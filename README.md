@@ -61,6 +61,25 @@ powershell -ExecutionPolicy Bypass -File .\install_shortcut.ps1
 
 ---
 
+## Linux Support (Beta)
+
+A zero-dependency Python 3 Linux version (**GUI + CLI + Waybar panel module**) using native `socket.AF_BLUETOOTH` + BlueZ is available in [`linux/`](linux/LINUX.md):
+
+```bash
+# Nothing OS GUI (requires python3-tk)
+python3 linux/nothing_headphone_a.py
+
+# CLI & Waybar panel battery pill
+python3 linux/nothing_headphone_a.py --status
+python3 linux/nothing_headphone_a.py --waybar
+python3 linux/nothing_headphone_a.py --anc high
+python3 linux/nothing_headphone_a.py --spatial concert
+```
+
+See [linux/LINUX.md](linux/LINUX.md) for full Linux & Waybar setup instructions.
+
+---
+
 ## Notes / Примечания
 
 - **Dual Connection (Phone + PC):** Nothing Headphone (a) exposes a single `NT LINK` RFCOMM control channel (Port 15). If your phone's Nothing X app is actively holding the control channel via Dual Connection, Windows may receive a timeout (`WSA 10051 / 10060`) until Nothing X on the phone is closed or Bluetooth is briefly reconnected.
