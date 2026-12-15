@@ -8,6 +8,21 @@ Built in pure C# (WinForms + GDI+ + Win32 Bluetooth RFCOMM / Winsock2 `AF_BTH`).
 
 ---
 
+## Screenshots
+
+<p align="center">
+  <img src="screenshots/home.png" alt="Home Screen — Battery, ANC, Spatial Audio, LDAC" width="320" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="screenshots/equalizer.png" alt="8-Band Parametric Equalizer & Ultra Bass" width="320" />
+</p>
+
+<p align="center">
+  <strong>Always-visible minimalist taskbar battery pill</strong> (Red = ANC · Blue = Transparency · Gray = Off)<br/><br/>
+  <img src="screenshots/taskbar-pill.png" alt="Taskbar Battery Pill States" />
+</p>
+
+---
+
 ## Features / Возможности
 
 - **Always-Visible Taskbar Battery Pill** — Minimalist dot + percentage widget docked directly on the Windows taskbar (no need to open the hidden tray!).
